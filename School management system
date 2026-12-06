@@ -1,0 +1,22 @@
+SchoolManagementSystem/
+│
+├── Controllers/
+│   ├── HomeController.cs
+│   ├── StudentController.cs
+│   └── TeacherController.cs
+│
+├── Models/
+│   ├── Student.cs
+│   └── Teacher.cs
+│
+├── Views/
+│   ├── Home/
+│   ├── Student/
+│   └── Teacher/
+│
+├── wwwroot/
+│   └── css/
+│       └── style.css
+│
+├── Program.cs
+└── appsettings.json
